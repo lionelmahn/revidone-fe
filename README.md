@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ReviDone Frontend
 
-## Getting Started
+Giao diện web của ReviDone, hệ thống quản lý công việc cho doanh nghiệp công nghệ, tích hợp AI hỗ trợ đánh giá Pull Request.
 
-First, run the development server:
+API nằm ở repo [revidone-be](https://github.com/lionelmahn/revidone-be).
 
-```bash
+## Công nghệ
+
+Next.js, React, TypeScript, Tailwind CSS.
+
+## Cách chạy
+
+Cần có Node.js 24 và chạy [revidone-be](https://github.com/lionelmahn/revidone-be) trước.
+
+```powershell
+git clone https://github.com/lionelmahn/revidone-fe.git
+cd revidone-fe
+npm ci
+Copy-Item .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Mở http://localhost:3000. Cả ba dòng API, Database, Redis báo "Hoạt động" là đúng.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Lệnh thường dùng
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Lệnh | Công dụng |
+|---|---|
+| `npm run dev` | Chạy và tự tải lại khi sửa code |
+| `npm run lint` | Kiểm tra lỗi code |
+| `npm run build` | Đóng gói |
 
-## Learn More
+## Cấu trúc
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Thư mục | Nội dung |
+|---|---|
+| `src/app` | Các trang |
+| `src/components` | Thành phần giao diện dùng lại |
+| `src/lib` | Gọi API và hàm dùng chung |
